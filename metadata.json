@@ -1,0 +1,6 @@
+{
+  "name": "Prism — On-Device Icon Pack Studio",
+  "description": "Phase 1 Android Kotlin/Compose project and interactive studio preview for Prism, an on-device glassmorphism icon pack studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
